@@ -1,0 +1,27 @@
+# Elevate Labs AI & ML Internship - Task 1
+
+## Task
+Data Cleaning and Preprocessing
+
+## Dataset
+Titanic Dataset
+
+## Tools Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+## Steps Performed
+1. Loaded the dataset.
+2. Explored the dataset.
+3. Checked missing values.
+4. Filled missing values.
+5. Dropped the Cabin column.
+6. Encoded categorical columns (Sex, Embarked).
+7. Standardized numerical columns.
+8. Saved the cleaned dataset.
+
+## Outcome
+The dataset was cleaned and prepared for machine learning.
